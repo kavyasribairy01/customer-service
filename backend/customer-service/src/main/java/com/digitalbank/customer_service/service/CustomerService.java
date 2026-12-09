@@ -1,0 +1,16 @@
+package com.digitalbank.customer_service.service;
+
+import com.digitalbank.customer_service.entity.Customer;
+
+import java.util.List;
+
+public interface CustomerService {
+
+    Customer createCustomer(Customer customer);
+
+    List<Customer> getAllCustomers();
+
+    Customer getCustomerById(Long id);
+
+    Customer updateCustomer(Long id, Customer customer);
+}
